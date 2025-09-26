@@ -1,8 +1,6 @@
-# Variables dinámicas para el mensaje de cumpleaños
 nombre = "Nombre de amigo"
 mensaje = "Espero que tengas un día increíble lleno de alegría y risas. 🎉🎂"
 
-# Contenido HTML completo con CSS y JavaScript incrustado
 html_content = f"""
 <!DOCTYPE html>
 <html lang="es">
@@ -95,7 +93,6 @@ html_content = f"""
 </html>
 """
 
-# Guardar el archivo HTML final listo para subir a GitHub
 with open("index.html", "w", encoding="utf-8") as file:
     file.write(html_content)
 
